@@ -11,7 +11,7 @@ bot_token = "8735498850:AAFE9El0HVeLiW10K_-lDLK70JYGEZagljo"
 
 chat_username = "@robotavr_lviv"
 
-DATABASE_URL = "postgresql://postgres:SFLJhDjQOmxLWRKojEEczqwIqPMKngZb@postgres.railway.internal:5432/railway?sslmode=require"
+DATABASE_URL = "postgresql://postgres:hrbqrCoCEDEMzALLHyoRByINLaAEBImX@postgres.railway.internal:5432/railway"
 
 client = TelegramClient("bot_session", api_id, api_hash).start(bot_token=bot_token)
 
