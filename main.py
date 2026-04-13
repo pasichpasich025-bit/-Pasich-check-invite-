@@ -13,7 +13,7 @@ chat_username = "@robotavr_lviv"
 
 DATABASE_URL = "postgresql://postgres:hrbqrCoCEDEMzALLHyoRByINLaAEBImX@postgres.railway.internal:5432/railway"
 
-client = TelegramClient("bot_session", api_id, api_hash).start(bot_token=bot_token)
+client = TelegramClient("bot_session_777", api_id, api_hash).start(bot_token=bot_token)
 
 # ---------- POSTGRES CONNECTION ----------
 try:
